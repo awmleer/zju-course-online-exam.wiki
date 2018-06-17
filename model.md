@@ -1,6 +1,6 @@
 # Online Exam Model
 
-## common
+## Common
 
 ```typescript
 class Teacher {
@@ -15,7 +15,7 @@ class Chapter { //可能需要其他组做，也可能是我们自己做
 }
 ```
 
-## question
+## Question
 
 ```typescript
 class QuestionOption {
@@ -30,12 +30,55 @@ class QuestionEntry {
     author: Teacher;
 }
 
-class QuestionDetail extends QuestionEntry {
+class QuestionForExam {
     options: QuestionOption[];
+}
+
+class QuestionDetail extends QuestionForExam {
     //groups: QuestionGroup[];
     solution: string;
     //chapter: Chapter;
     keypoints: string[];
+}
+
+class QuestionGroupEntry {
+    id: number;
+    name: string;
+}
+
+class QuestionGroupDetail extends QuestionGroupEntry {
+    questions: QuestionEntry[];
+}
+
+class ExamEntry {
+    id: number;
+    name: string;
+    description: string;
+    displayStartTime: time;
+    displayEndTime: time;
+    availableStartTime: time;
+    availableEndTime: time;
+    createAt: time;
+    course: Course;
+}
+
+class ExamDetail extends ExamEntry {
+    questions: QuestionDetail[];
+    participation?: ExamParticipation;
+}
+
+class ExamParticipation {
+    id: number;
+    user: User;//maybe student?
+    startTime: time;
+    endTime: time;//如果是null表示没有交卷
+    score: number;
+    exame: Exam;
+	answer: json;
+}
+
+class ExamPaper extends ExamEntry {
+    questions: QuestionForExam[];
 }
 ```
 
