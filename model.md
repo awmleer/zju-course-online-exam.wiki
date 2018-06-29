@@ -30,7 +30,7 @@ class QuestionEntry {
     author: Teacher;
 }
 
-class QuestionForExam {
+class QuestionForExam extends QuestionEntry {
     options: QuestionOption[];
 }
 
