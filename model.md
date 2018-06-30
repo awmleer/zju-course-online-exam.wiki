@@ -1,5 +1,15 @@
 # Online Exam Model
 
+## Account
+
+```typescript
+class User {
+    id: number;
+    name: string;
+    type: 'teacher'|'student';
+}
+```
+
 ## Common
 
 ```typescript

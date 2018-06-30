@@ -20,6 +20,26 @@
 
 出现unexcepted error会返回http状态码为500的响应。
 
+## Account
+
+### /account/profile/ `GET`
+
+```
+User
+```
+
+### /account/fake-login/ `POST`
+
+data:
+
+```
+{
+    id,
+    name,
+    type
+}
+```
+
 ## Question
 
 ### /question/list/ `GET`
@@ -107,7 +127,7 @@ data:
 ```typescript
 {
 	name: string;
-    questions: QuestionEntry[];
+    questionIds: number[];
 }
 ```
 
@@ -117,10 +137,10 @@ permission: teacher
 
 data:
 
-```
+```typescript
 {
 	name: string;
-    questions: QuestionEntry[];
+    questionIds: number[];
 }
 ```
 
