@@ -187,7 +187,7 @@ data:
     availableStartTime: time;
     availableEndTime: time;
     course: Course;
-    questions: QuestionDetail[];
+    questionIds: number[];
 }
 ```
 
@@ -206,7 +206,7 @@ data:
     availableStartTime: time;
     availableEndTime: time;
     course: Course;
-    questions: QuestionDetail[];
+    questionIds: number[];
 }
 ```
 

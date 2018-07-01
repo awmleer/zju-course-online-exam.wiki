@@ -29,8 +29,8 @@ class Chapter { //可能需要其他组做，也可能是我们自己做
 
 ```typescript
 class QuestionOption {
-    value:string;
-    text:string;
+    key:string;
+    content:string;
 }
 
 class QuestionEntry {
@@ -74,7 +74,7 @@ class ExamEntry {
 
 class ExamDetail extends ExamEntry {
     questions: QuestionDetail[];
-    participation?: ExamParticipation;
+    //participation?: ExamParticipation;
 }
 
 class ExamParticipation {
